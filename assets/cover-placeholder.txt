@@ -1,0 +1,1 @@
+This repository does not include a cover image. Replace this file with an image named assets/cover.png (recommended size 1920x1080) to be used as PPT cover.
